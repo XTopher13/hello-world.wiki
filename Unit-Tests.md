@@ -1,8 +1,8 @@
 # Overview
 Unit Tests are an essential part of any application. This document will provide an overview of the Unit Testing used by Hello-World.
 
-# Research
-In order to make a decision on which Unit Test project is best for Hello-World, the following options were considered:
+## Research
+**NUnit 3** was decided as the best Unit Test project for Hello-World, after the following options were considered:
 
 1. xUnit
 2. NUnit 3
@@ -19,5 +19,13 @@ In order to make a decision on which Unit Test project is best for Hello-World, 
 Can we run .NET Framework Unit Tests for our .NET 8 application? <br>
 _Answer:_ Technically, yes, but it is not recommended. This disqualifies option 4.
 
+### Take-aways
+**xUnit**: open source, simple, extensible, with high community support, a research-focused naming scheme ("Theory", "Fact"), and built for parallel execution. This would be best for a small, modern application.
 
+**NUnit**: open source, more robust, but with more familiar syntax and tags for set up and tear down. This would be best for a more robust application.
+
+**MSTest**: microsoft's built-in unit tests with the syntax I'll be most familiar with ("TestMethod", "TestInitialize") that comes integrated in Visual Studio. This would be best for a team heavily invested in Microsoft.
+
+### Decision
+I'm going to go with **NUnit** because while xUnit is the most unknown to me (which would be a great learning opportunity), and while NUnit is not as necessary for such a small project, NUnit will be just slightly different allowing some learning without having the overhead of learning xUnit's parallelized execution. It seems to be the "Goldilocks" option, so at this time, I'll pursue NUnit with an eye to xUnit in the future.
 
